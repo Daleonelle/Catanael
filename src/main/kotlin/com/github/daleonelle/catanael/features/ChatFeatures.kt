@@ -1,7 +1,7 @@
-package com.example.features
+package com.github.daleonelle.catanael.features
 
-import com.example.ExampleMod
-import com.example.utils.ChatUtils
+import com.github.daleonelle.catanael.ExampleMod
+import com.github.daleonelle.catanael.utils.ChatUtils
 import net.minecraftforge.client.event.ClientChatReceivedEvent
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent
 

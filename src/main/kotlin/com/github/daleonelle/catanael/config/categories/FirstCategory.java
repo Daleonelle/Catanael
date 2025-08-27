@@ -1,4 +1,4 @@
-package com.example.config.categories;
+package com.github.daleonelle.catanael.config.categories;
 
 import com.google.gson.annotations.Expose;
 import io.github.moulberry.moulconfig.annotations.ConfigEditorBoolean;
